@@ -61,6 +61,18 @@ This file records durable project decisions. It should stay lightweight and shou
 - **Consequences:** The current milestone should contain one choice, one immediate visible state change, and a reset path. RTWP, simultaneous ticks, event-driven simulation, regional systems, and durable gameplay architecture are deferred until a smaller interaction works and is easy to change.
 - **Related docs:** `docs/current-state.md`, `docs/milestones.md`, `docs/vision.md`
 
+### 2026-11-02 — Bounded economic strategy inspirations
+
+- **Decision:** Use Offworld Trading Company's economic competition and Victoria 3's evolving economic systems and systemic interactions as inspirations for Frontier Company's economic strategy direction.
+- **Rationale:** Economic depth can support company identity and meaningful choices when players have compelling reasons to engage, consequences extend beyond profit, and cause and effect remain understandable. Meaningful competition can come from independent companies and an evolving world without requiring PvP.
+- **Consequences:** Evaluate future economic prototypes against four lessons: purposeful economic depth; competition that does not depend on PvP; systemic consequences beyond profit; and feedback that explains what happened, why, available responses, and lessons learned. Preserve compact solo scope, RTWP with simultaneous ticks, bounded campaigns, and the existing basic interaction proof as the immediate target. Specific economic mechanics, competitor behavior, and simulation architecture remain undecided. This does not commit the project to reproducing either reference game or establish factual claims about why either game's audience was limited.
+- **Source:** [Shared conversation handoff summary](https://chatgpt.com/s/t_6ae89976ba3c8191b99cac57f01a14e2), applied to this project at the user's request.
+- **Related docs:** `docs/vision.md`, `docs/current-state.md`, `docs/milestones.md`
+
+### Feature implementation after initial setup
+
+The repository foundation is complete. Approval for the first structural changes applied to initial setup. Agents can now implement and test requested features across files without seeking approval for each edit. This keeps solo development moving while preserving the planning guidance and specific approval requirements in `AGENTS.md`.
+
 ### 2026-12-21 — Short economic campaigns
 
 The player owns a chartered company that can gradually gain governmental powers. Sub-companies and the needs and influence of residents can challenge the owner's plans in a mixed economy. Keep the focus on economic decisions that matter within one short, replayable run. The fictional setting spans medieval craft through early mechanization, with steam as the ceiling.

@@ -30,6 +30,7 @@ Confirmed project files include:
 - The foundation docs should serve as source-of-truth constraints for Codex and future implementation work.
 - The [vision](vision.md) defines short economic campaigns, a chartered company in a mixed economy, a hex island, extraction and refining, four market levels and a preference for accessible physical logistics.
 - These are design decisions only. Detailed rules remain open. [Island economy experiments](notes/island-economy.md) collects provisional examples.
+- Economic strategy direction now incorporates bounded inspiration from Offworld Trading Company and Victoria 3: purposeful economic depth, competition without requiring PvP, consequences beyond profit, and understandable complexity. This is documented design guidance; no economic systems have been implemented.
 
 ## Current implementation status
 
