@@ -37,7 +37,7 @@ public sealed class FrontierGame : MonoBehaviour
     {
         game=new Expedition(seed);
         selected=game.Map.First(s=>s.X==0 && s.Y==0);
-        confirm=false; speed=tab=0; elapsed=0;
+        confirm=false; lot=1; speed=tab=0; elapsed=0;
     }
     void Step()
     {
@@ -117,7 +117,7 @@ public sealed class FrontierGame : MonoBehaviour
         label.fontSize=size;
         label.fontStyle=size>=19?FontStyle.Bold:FontStyle.Normal;
         label.alignment=center?TextAnchor.MiddleCenter:TextAnchor.MiddleLeft;
-        label.normal.textColor=C(color);
+        label.hover.textColor=label.normal.textColor=C(color);
         GUI.Label(new Rect(x,y,w,28),text,label);
     }
     bool Btn(float x,float y,float w,string text,bool active=true,bool accent=false)
@@ -176,21 +176,32 @@ public sealed class FrontierGame : MonoBehaviour
         bool own=s.Owner==0;
         Text(850,150,385,(s.Rich?"Rich ":"")+Goods[s.Good]+"   /   "+(s.Owner<0?"Unclaimed":Names[s.Owner]),22,hues[s.Good]);
         int rate=(s.Rich?3:2)*Mathf.Max(1,s.Level);
-        Text(850,184,390,$"{rate} per tick     {(!game.Started || s==f.Port?"Port site":game.Delay(0,s)+" ticks to port")}     Bid {game.Bid(s.Good)}",16);
+        string route="Port site";
+        if(s.Owner>0) route=game.Firms[s.Owner].Port==s?"Rival port":"Rival outpost";
+        else if(game.Started && s!=f.Port)
+        {
+            int delay=game.Delay(0,s);
+            route=delay==1?"1 tick to port":delay+" ticks to port";
+        }
+        Text(850,184,390,$"{rate} per tick     {route}     Bid {game.Bid(s.Good)}",16);
         if(!game.Started)
         {
             Text(850,227,390,"Choose your first resource. Fields feed workers.",16,Muted);
             Text(850,254,390,"A + marks rich land. The first claim is free.",16,Muted);
             if(Btn(850,303,385,"Found Meridian port here",s.Owner<0,true)) game.Found(0,s);
             Text(850,374,385,"THE ISLAND CHARTER",18,Gold);
-            Text(850,414,390,"Outvalue two rivals or earn 80 standing.",16);
+            Text(850,414,390,"Lead valuation or lead standing with 80+.",16);
             Text(850,448,390,"Buy their charters or declare independence",16);
             Text(850,475,390,"for an early win. See Charters for details.",16);
             Text(850,535,390,"Start paused. Press N to advance one tick.",16,Mint);
             if(Btn(850,590,385,"Scout another island")) ResetRun(game.Seed+1);
             return;
         }
-        Text(850,216,390,own?$"Stored {s.Stock}    In transit {s.Cargo}    ETA {s.ETA}":$"Upkeep 4 + haulage. Network fee {game.Overhead(0)}/tick.",16,Muted);
+        string status="Upkeep 4 per tick plus haulage.";
+        if(s==f.Port) status=$"Port store: {f.Stock[s.Good]} {Goods[s.Good]}   /   See Trade for all goods";
+        else if(own) status=$"Stored {s.Stock}    In transit {s.Cargo}    ETA {s.ETA}";
+        else if(s.Owner>0) status="This site belongs to "+Names[s.Owner]+".";
+        Text(850,216,390,status,16,Muted);
         if(Btn(850,254,385,s.Owner>0?"Rival estate":s.Level==2?"Fully developed":(own?"Double output":"Establish outpost")+"   /   "+s.Cost,
             s.Owner<=0 && s.Level<2 && f.Cash>=s.Cost,true)) game.Build(0,s);
         if(own && s!=f.Port)
@@ -204,14 +215,16 @@ public sealed class FrontierGame : MonoBehaviour
         if(Btn(850,464,385,$"Build smithy   /   150       Owned {f.Smiths}",f.Cash>=150)) game.Factory(0,true);
         Text(850,514,390,"Each workshop costs 2 per tick, even if idle.",15,Muted);
         Text(850,551,390,$"Residents need {game.Reserve(0,0)/2} grain each tick.",16);
-        Text(850,582,390,"Emergency imports cost extra. Fees rise past 8 sites.",15,Muted);
+        Text(850,582,390,"Imports cost extra. Fees rise after 8 sites.",15,Muted);
         if(Btn(850,631,385,"Manage port stores and exports")) tab=1;
     }
+    static readonly string[] Columns={"Port","Firm","Island","Sea","Keep"};
     void TradePanel()
     {
         Text(850,146,250,"PORT    /    Prices per lot",17,Gold);
         if(Btn(1110,142,125,"Lots: "+lot)) lot=lot==1?5:lot==5?10:1;
-        Text(850,178,405,"Goods          Port     Firm    Island    Sea     Keep",15,Muted);
+        Text(850,178,80,"Goods",15,Muted);
+        for(int j=0;j<Columns.Length;j++) Text(932+60*j,178,50,Columns[j],15,Muted,true);
         for(int g=0;g<5;g++)
         {
             int y=210+86*g;
