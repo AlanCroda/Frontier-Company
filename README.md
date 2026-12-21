@@ -2,7 +2,7 @@
 
 Frontier Company is a compact economic strategy game in development by a solo developer using Unity. In short, replayable campaigns, you run a chartered company on a fictional hexagonal island. Build outposts, refine resources and trade with rivals and the outside world as your company gains public authority. The intended game uses Real-Time with Pause (RTWP) and simultaneous ticks.
 
-**Experimental branch** — Open `Assets/Scenes/SampleScene.unity` in Unity 2022.3.62f1, press Play and maximize Game. See the [play guide](docs/play.md) for your first expedition.
+**Experiment 02 · Living Island** — Open `Assets/Scenes/SampleScene.unity` in Unity 2022.3.62f1, press Play and maximize Game. See the [play guide](docs/play.md) for your first expedition.
 
 ## Project posture
 

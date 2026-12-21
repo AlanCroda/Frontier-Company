@@ -2,6 +2,7 @@ using UnityEditor;
 using UnityEditor.SceneManagement;
 using UnityEngine;
 using System.Linq;
+using Frontier;
 
 [InitializeOnLoad]
 public static class ExpeditionChecks
@@ -23,21 +24,25 @@ public static class ExpeditionChecks
         if(!EditorApplication.isPlaying || ++frames<30) return;
         SessionState.SetBool(Key,false);
         EditorApplication.update-=Check;
-        var view=Object.FindObjectOfType<FrontierGame>();
-        if(!view) { EditorApplication.Exit(1); return; }
-        var sim=view.Campaign;
-        sim.Found(0,sim.Map.First(s=>s.X==0 && s.Y==0));
-        sim.Build(0,sim.Map.First(s=>s.Owner<0));
-        view.SendMessage("Step");
-        if(sim.Turn!=1 || !sim.Map.Any(s=>s.Owner==0 && s.Cargo>0))
+        try
         {
-            Debug.LogError("First shipment failed");
-            EditorApplication.Exit(1);
-            return;
+            var view=Object.FindObjectOfType<FrontierGame>();
+            var sim=view.Campaign;
+            sim.Found(0,sim.Map.First(s=>s.X==0 && s.Y==0));
+            sim.Found(0,sim.Map.First(s=>s.Good==1 && sim.CanFound(0,s)));
+            for(int i=0;i<16;i++) sim.Advance();
+            if(sim.Routes.Count==0) throw new System.Exception("No freight");
+            var copy=JsonUtility.FromJson<Expedition>(JsonUtility.ToJson(sim));
+            while(!sim.Finished && sim.Month<48)
+            {
+                view.SendMessage("Step");
+                copy.Tick();
+                if(JsonUtility.ToJson(sim)!=JsonUtility.ToJson(copy)) throw new System.Exception("Reload diverged");
+            }
+            if(!sim.Finished) throw new System.Exception("No settlement");
+            Debug.Log("Living Island Play Mode, cargo and save replay passed: "+sim.End);
+            EditorApplication.Exit(0);
         }
-        while(sim.End==null && sim.Turn<72) view.SendMessage("Step");
-        if(sim.End==null) { EditorApplication.Exit(1); return; }
-        Debug.Log("Frontier Play Mode bootstrap, dispatch and settlement passed: "+sim.End);
-        EditorApplication.Exit(0);
+        catch(System.Exception e) { Debug.LogException(e); EditorApplication.Exit(1); }
     }
 }

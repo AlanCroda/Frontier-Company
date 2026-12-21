@@ -104,11 +104,17 @@ Target 60–90 minutes including typical pauses. Provide a visible deadline, mea
 
 Plan for an expedition's outcome to influence the next island. Defer design and implementation of carryover until the standalone loop is enjoyable across repeated runs with no persistent rewards. Geography, markets, competitors and events should sustain replayability first.
 
+## Accepted for Experiment 02
+
+Keep working quantities small to support scarcity and mental arithmetic. Settlements employ single-digit crews at the start. Sites feed local stores. Timed shipments connect towns to their port. Test competing companies, resident needs, variable export specialties, local saves and four victory routes before considering persistent progression. Exact prices and thresholds remain experimental.
+
 ## Open
+
+How often does the island specialty change a profitable opening? Can players identify the buyer behind a price change and tell when a road upgrade is worth its cost?
 
 ### Experimental campaign
 
-The [Meridian experiment](play.md) tries specific timing, prices, AI and victory rules on an isolated branch. Which choices should survive playtesting? The experiment changes no accepted production architecture or main-branch prototype order.
+The [Living Island experiment](play.md) tries specific timing, prices, AI and victory rules on an isolated branch. Which choices should survive playtesting? The experiment changes no accepted production architecture or main-branch prototype order.
 
 ### Campaign resolution
 

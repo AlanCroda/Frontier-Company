@@ -1,10 +1,10 @@
-# Experimental branch state
+# Experiment 02 · Living Island
 
-Unity 2022.3.62f1 loads the playable Meridian expedition in SampleScene through a runtime initializer. See the [play guide](play.md) for scope, controls and verification.
+The experimental branch runs a 48-month island campaign in Unity 2022.3.62f1. Open SampleScene and press Play. See [the play guide](play.md). Experiment 01 remains available at commit 088dccd.
 
-- Assets/Expedition.cs contains the seeded economy, rival decisions and simultaneous settlement phases.
-- Assets/FrontierGame.cs supplies the map, time controls and game interface.
-- Assets/Editor/ExpeditionChecks.cs runs a batch Play Mode smoke check.
-- Checks/Campaigns.cs exercises the simulation independently of the Editor.
+- Expedition.cs owns seeded geography, towns, company state, time, charters and victory checks.
+- Economy.cs covers recipes, market clearing, resident demand, freight, foreign prices and rival investment.
+- FrontierGame.cs controls Play Mode, time and a local save. IslandMap.cs and Ledgers.cs draw the interactive map and company panels.
+- Editor/ExpeditionChecks.cs runs the batch Play Mode check. Checks/Campaigns.cs runs without Unity.
 
-The branch tests an end-to-end loop under explicit experimental authorization. Implementation choices here remain provisional. The original interaction proof remains the baseline plan on main.
+The experimental values are provisional. Town populations represent workers in aggregate. Company reserves replace internal currency transfers. Local quotes signal scarcity, island transactions settle instantly and overseas buyers use a reference price and shipping limit. Wagons travel direct links. Rivals invest under different policies, gain standing through profitable supply and can go bankrupt. They do not buy other charters or declare independence. Independent subsidiaries, persistent rewards and individual households remain deferred.
