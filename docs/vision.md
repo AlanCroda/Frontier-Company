@@ -18,6 +18,17 @@ The player builds and controls a small organization operating inside a changing 
 - **Finishable scope:** the project should stay compact enough for solo development.
 - **Early testability:** core assumptions should become playable and testable early.
 
+## Economic strategy direction
+
+Frontier Company takes inspiration from Offworld Trading Company's economic competition and Victoria 3's evolving economic systems and systemic interactions. These references guide design questions; the project is not intended to become a smaller version of either game or inherit their scope or complexity.
+
+- **Economic depth needs purpose:** players should have compelling reasons to engage with economic decisions, connected to their company, its commitments, and the surrounding world.
+- **Competition need not depend on PvP:** independent companies and an evolving world can provide meaningful competitive pressure. Their specific implementation remains undecided.
+- **Consequences extend beyond profit:** economic decisions should affect the wider situation and future choices, supporting the existing pillars of systemic interaction and emergent consequences.
+- **Complexity must be understandable:** players should be able to understand what happened, why it happened, what they can do, and what they can learn. Readability should support depth rather than remove it.
+
+The intent is to preserve compelling economic strategy while learning from potential barriers to its audience, without treating claims about either reference game's commercial performance as established facts. These lessons remain bounded by compact solo development, RTWP, finishable campaigns, and early playable validation. They do not define an economy model or expand the first interaction proof.
+
 ## Scope principles
 
 - Prefer depth from interaction over breadth from content volume.

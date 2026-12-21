@@ -1,6 +1,6 @@
 # Current State
 
-_Last reviewed: 2026-10-18_
+_Last reviewed: 2026-11-02_
 
 ## Repository state
 
@@ -29,6 +29,7 @@ Confirmed project files include:
 - The immediate target is a basic interaction proof, not a representative first gameplay loop.
 - The foundation docs should serve as source-of-truth constraints for Codex and future implementation work.
 - Detailed gameplay systems are not yet decided.
+- Economic strategy direction now incorporates bounded inspiration from Offworld Trading Company and Victoria 3: purposeful economic depth, competition without requiring PvP, consequences beyond profit, and understandable complexity. This is documented design guidance; no economic systems have been implemented.
 
 ## Current implementation status
 

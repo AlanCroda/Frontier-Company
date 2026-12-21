@@ -12,8 +12,9 @@ The project prioritizes ownership, company identity, meaningful risk, systemic i
 - Treat `docs/vision.md`, `docs/current-state.md`, `docs/decisions.md`, and `docs/milestones.md` as source-of-truth constraints.
 - Make small, reversible changes that fit a solo Unity project.
 - Do not invent detailed gameplay systems, balance rules, resources, factions, map structures, campaign rules, or content taxonomies unless the user has explicitly decided them.
-- If a request appears to require a structural, architectural, or design-direction change, propose a short plan before editing.
-- Planning is not required for small mechanical edits, documentation maintenance, or narrow implementation tasks that fit existing decisions.
+- During initial repository setup, obtain approval before making the first structural changes. This project's foundation is already in place.
+- For features that fit the established structure and accepted decisions, implement and test across all necessary files without pausing for per-file approval. Routine edits and documentation maintenance need no advance plan.
+- If a task changes the overall project structure, architecture, or design direction, share a short plan before editing. The plan itself does not require a separate approval step.
 - Prefer clarity over abstraction. Avoid process overhead that would be more suitable for a larger team.
 
 ## Documentation responsibilities
