@@ -106,6 +106,10 @@ Plan for an expedition's outcome to influence the next island. Defer design and 
 
 ## Open
 
+### Experimental campaign
+
+The [Meridian experiment](play.md) tries specific timing, prices, AI and victory rules on an isolated branch. Which choices should survive playtesting? The experiment changes no accepted production architecture or main-branch prototype order.
+
 ### Campaign resolution
 
 - How should assets, debt and temporary price spikes affect valuation? How are ties and competing victory claims resolved, including claims on the same tick?

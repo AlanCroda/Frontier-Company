@@ -1,5 +1,7 @@
 # Milestones
 
+**Experimental branch priority** — Play the [Meridian expedition](play.md), assess readability and compare strategies across islands. The original main-branch plan below remains separate.
+
 Milestones for Frontier Company should be lightweight and organized around playable validation chunks. They are not rigid production phases or calendar commitments.
 
 ## Completed milestone: Production foundation

@@ -2,7 +2,7 @@
 
 Frontier Company is a compact economic strategy game in development by a solo developer using Unity. In short, replayable campaigns, you run a chartered company on a fictional hexagonal island. Build outposts, refine resources and trade with rivals and the outside world as your company gains public authority. The intended game uses Real-Time with Pause (RTWP) and simultaneous ticks.
 
-This repository has a lightweight production foundation and an otherwise minimal Unity scaffold. The current priority is a basic interaction proof: one player choice, one immediate visible result, and a quick reset. This deliberately comes before a full gameplay loop, RTWP behavior, tick processing, or durable gameplay architecture.
+**Experimental branch** — Open `Assets/Scenes/SampleScene.unity` in Unity 2022.3.62f1, press Play and maximize Game. See the [play guide](docs/play.md) for your first expedition.
 
 ## Project posture
 
@@ -34,7 +34,7 @@ Frontier Company prioritizes:
 
 ## Development status
 
-The repository contains an early Unity project scaffold with Unity's sample scene and no gameplay scripts. The intended game still uses RTWP with simultaneous ticks, but that time model is not a requirement for the first prototype target. See `docs/milestones.md` for the current scaled-down validation target.
+This branch contains a playable campaign experiment. Its mechanics and values are provisional. The main branch retains the original milestone sequence.
 
 ## How to start
 
