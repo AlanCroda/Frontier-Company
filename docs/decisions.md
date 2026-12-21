@@ -61,7 +61,55 @@ This file records durable project decisions. It should stay lightweight and shou
 - **Consequences:** The current milestone should contain one choice, one immediate visible state change, and a reset path. RTWP, simultaneous ticks, event-driven simulation, regional systems, and durable gameplay architecture are deferred until a smaller interaction works and is easy to change.
 - **Related docs:** `docs/current-state.md`, `docs/milestones.md`, `docs/vision.md`
 
+### 2026-12-21 — Short economic campaigns
+
+The player owns a chartered company that can gradually gain governmental powers. Sub-companies and the needs and influence of residents can challenge the owner's plans in a mixed economy. Keep the focus on economic decisions that matter within one short, replayable run. The fictional setting spans medieval craft through early mechanization, with steam as the ceiling.
+
+### 2026-12-21 — Hex island and production
+
+Basic resources occur on island hexes. Rich and special deposits can spawn randomly or through events, changing the value of locations between and during runs. Players can extract and use raw goods or refine them for greater value, practical use or both.
+
+### 2026-12-21 — Four markets and accessible logistics
+
+Each outpost has a local market. Each faction aggregates its outposts. The island aggregates the player and AI factions. The external market represents the wider world. Keep local availability distinct from aggregate supply so geography matters.
+
+Prefer physical transport and outpost storage. Ease of use takes priority over simulation detail. Players should be able to diagnose shortages and act without managing each delivery. See the [vision](vision.md) for the scope of each market.
+
+### 2026-12-21 — One expedition with four paths to victory
+
+An external authority grants provisional charters. Several companies can earn permanent operating rights. Only one can win the governing charter. Independence challenges the authority itself. Charter standing is one political path, so other strategies need no conversion into standing points.
+
+| Path | Victory aim |
+| --- | --- |
+| Economic | Hold the highest company valuation at the end of the game. |
+| Political | Earn the governing charter through standing with the external authority. Reward meaningful achievements across trade, industry and public welfare. |
+| Acquisition | Buy every rival company's charter before competitors consolidate. |
+| Independence | Dominate the island economy and secure independence from the external authority. This is the hardest path. |
+
+Target 60–90 minutes including typical pauses. Provide a visible deadline, meaningful rival competition, changing markets and opportunities to recover from setbacks. Bankruptcy follows exhausted recovery options. Expiry closes outstanding objectives and triggers final evaluation. Ordinary renewal alone does not settle victory.
+
+### 2026-12-21 — Future effects between islands
+
+Plan for an expedition's outcome to influence the next island. Defer design and implementation of carryover until the standalone loop is enjoyable across repeated runs with no persistent rewards. Geography, markets, competitors and events should sustain replayability first.
+
 ## Open
+
+### Campaign resolution
+
+- How should assets, debt and temporary price spikes affect valuation? How are ties and competing victory claims resolved, including claims on the same tick?
+- What standing earns political victory? Which routes end play early? Can a rival win before expiry?
+- What defines consolidation, buyout eligibility and charter prices? How does an acquisition affect the acquired company's operations?
+- What demonstrates economic dominance and successful independence? Can serious breaches lead to charter revocation?
+- Which investments pay off in time for players to enjoy the returns? See [campaign playtest notes](notes/campaign.md).
+
+### Economic design questions for later playable chunks
+
+- Which powers can the company gain, and how do sub-companies and residents influence its choices?
+- Which deposits, discovery methods and recipes create meaningful alternatives within that time?
+- How do local prices and trades relate to aggregate markets? What can players see about rivals and overseas demand?
+- How much physical movement, storage detail and automation makes delivery problems easiest to understand?
+
+These questions can wait until a playable chunk needs them. [Island economy experiments](notes/island-economy.md) suggests ways to investigate them.
 
 ### Basic interaction content
 

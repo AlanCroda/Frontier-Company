@@ -1,6 +1,6 @@
 # Current State
 
-_Last reviewed: 2026-10-18_
+_Last reviewed: 2026-12-21_
 
 ## Repository state
 
@@ -28,7 +28,8 @@ Confirmed project files include:
 - RTWP and simultaneous ticks describe the intended game, but are deferred from the first prototype target.
 - The immediate target is a basic interaction proof, not a representative first gameplay loop.
 - The foundation docs should serve as source-of-truth constraints for Codex and future implementation work.
-- Detailed gameplay systems are not yet decided.
+- The [vision](vision.md) defines short economic campaigns, a chartered company in a mixed economy, a hex island, extraction and refining, four market levels and a preference for accessible physical logistics.
+- These are design decisions only. Detailed rules remain open. [Island economy experiments](notes/island-economy.md) collects provisional examples.
 
 ## Current implementation status
 

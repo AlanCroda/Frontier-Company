@@ -70,6 +70,8 @@ Create the smallest possible Unity interaction that confirms the project can acc
 
 Turn the proven interaction into one short before-choice-after cycle that asks a meaningful but deliberately narrow question.
 
+One candidate is to sell a raw good now or refine it for company use. Use a fixed example and show the immediate tradeoff. Check whether the player can explain what they gave up without opening a market screen.
+
 ### Includes
 
 - A starting state.
@@ -105,6 +107,8 @@ Test the smallest slice of RTWP and simultaneous tick behavior only after the un
 
 Validate one meaningful interaction between company choices and the regional ecosystem.
 
+One candidate is a local shortage despite a faction surplus. Test whether a player can identify a delayed delivery and choose a response from the outpost view. A single shipment between two stores is enough to explore this without building all four markets.
+
 ### Includes
 
 - A narrow systemic interaction.
@@ -116,3 +120,7 @@ Validate one meaningful interaction between company choices and the regional eco
 - Complete economy model.
 - Complete campaign model.
 - Large content expansion.
+
+## Future prerequisite for progression between islands
+
+First validate repeated standalone campaigns with no carryover. Check whether a different island changes the player's strategy, investments have time to pay off and players want another run. Only then explore how one expedition's outcome could affect the next.

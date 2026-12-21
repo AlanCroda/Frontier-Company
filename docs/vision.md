@@ -2,12 +2,38 @@
 
 ## Project identity
 
-Frontier Company is a compact, systems-driven strategy game built in Unity by a solo developer. Its approved time model is Real-Time with Pause (RTWP), operating on a simultaneous tick-based system.
+Frontier Company is a compact economic strategy game built in Unity by a solo developer. It uses Real-Time with Pause (RTWP) and simultaneous ticks. In each short, replayable campaign, the player owns a small chartered company that can gradually acquire governmental powers on a changing island.
 
-The player builds and controls a small organization operating inside a changing regional ecosystem. The game should create strategic pressure through systemic interaction, contextual risk, and the consequences of player commitments rather than through a large content volume.
+The fictional setting blends medieval crafts and early mechanization. Steam power is the upper limit. The setting borrows from human eras without following a historical timeline.
+
+Three references guide different parts of play. *Victoria 3* inspires interdependent production and markets. *Offworld Trading Company* inspires competition over resources and the timing of trades. *Against the Storm* sets the ambition for a compact run where changing conditions reward a different plan next time.
+
+## The island economy
+
+Establish outposts on a hexagonal island, extract basic resources and decide what to use, sell or refine. Processing can increase sale value, supply the company's own operations or do both. Rich and special deposits can appear through random placement or events. A new find should give the player reason to reconsider an investment while there is still time to act.
+
+The economy is mixed. The player directs the parent company. Sub-companies can pursue interests of their own, and residents' needs and influence can put pressure on company decisions. Gaining public authority should deepen those choices within the same short campaign.
+
+| Market | Scope | Player question |
+| --- | --- | --- |
+| Local | One outpost, its stored goods, production and demand | What can I use here now? |
+| Faction | All outposts belonging to one faction | Where do I have a surplus or shortage across my company? |
+| Island | All factions together, including AI rivals | Who else can supply this good or compete for it? |
+| External | The world beyond the island | Is importing or exporting worthwhile? |
+
+Prefer physical shipments between outpost stores. A faction surplus can coexist with a local shortage. The player should be able to see why, when relief is expected and what they can change. Abstract routine transport whenever more detail would make those answers harder to find or demand repetitive management.
+
+## One expedition per island
+
+Aim for 60–90 minutes including typical pauses. Establish a foothold, expand, specialize and consolidate while competitors pursue their own interests. A visible charter deadline gives investments a time horizon. Pausing stops the clock. Market changes, residents' needs and rival decisions should create pressure and opportunities.
+
+The shared objective is to determine the island's economic future. Compete through end-of-run valuation, political standing, buying all rival charters before consolidation or the harder pursuit of independence through economic dominance. Several companies can retain permanent charters, but only one can hold the superior governing charter.
+
+Each island must be worth replaying on its own. Defer effects from previous expeditions until that holds.
 
 ## Design pillars
 
+- **Accessible complexity:** make the immediate choice and its consequences easy to read. Let players inspect the underlying causes on demand.
 - **Ownership:** the player should feel responsible for the organization they build and the consequences it creates.
 - **Company identity:** the organization should develop a recognizable character through player choices and constraints.
 - **Meaningful risk:** choices should involve tradeoffs, exposure, and consequences rather than guaranteed optimization.
@@ -43,9 +69,11 @@ The following areas are intentionally not specified yet:
 - exact economy model;
 - exact regional simulation model;
 - company roles, jobs, units, or staff structure;
-- resources, markets, or production chains;
-- map structure;
-- campaign structure;
+- specific goods, recipes, deposit properties and discovery rules;
+- pricing, trade, transport detail and market information visibility;
+- island size, generation rules and outpost placement;
+- forms of public authority, sub-company autonomy and population influence;
+- exact pacing, victory thresholds, competing claims and future carryover effects;
 - tick length, timing values, and simulation scheduling details;
 - user interface layout;
 - balance values;

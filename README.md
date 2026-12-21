@@ -1,6 +1,6 @@
 # Frontier Company
 
-Frontier Company is a compact, systems-driven strategy game being developed in Unity by a solo developer. Its approved time model is Real-Time with Pause (RTWP), operating on a simultaneous tick-based system. The player builds and controls a small organization operating inside a changing regional ecosystem.
+Frontier Company is a compact economic strategy game in development by a solo developer using Unity. In short, replayable campaigns, you run a chartered company on a fictional hexagonal island. Build outposts, refine resources and trade with rivals and the outside world as your company gains public authority. The intended game uses Real-Time with Pause (RTWP) and simultaneous ticks.
 
 This repository has a lightweight production foundation and an otherwise minimal Unity scaffold. The current priority is a basic interaction proof: one player choice, one immediate visible result, and a quick reset. This deliberately comes before a full gameplay loop, RTWP behavior, tick processing, or durable gameplay architecture.
 
@@ -9,6 +9,7 @@ This repository has a lightweight production foundation and an otherwise minimal
 Frontier Company prioritizes:
 
 - ownership and company identity;
+- accessible complexity;
 - meaningful risk;
 - systemic interaction;
 - contextual strategy;
@@ -24,6 +25,12 @@ Frontier Company prioritizes:
 - `docs/current-state.md` — factual snapshot of what currently exists.
 - `docs/decisions.md` — accepted, open, and rejected project decisions.
 - `docs/milestones.md` — lightweight playable-chunk milestone direction.
+
+## Provisional design notes
+
+- [Island economy experiments](docs/notes/island-economy.md)
+- [Goods and prices proof of concept](docs/notes/goods-and-prices.md)
+- [Campaign pacing and victory playtests](docs/notes/campaign.md)
 
 ## Development status
 
